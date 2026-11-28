@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net11.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <RootNamespace>ServiceManager.ConfigBase</RootNamespace>
     <AssemblyName>ServiceManager.ConfigBase</AssemblyName>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>

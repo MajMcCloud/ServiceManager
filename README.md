@@ -4,7 +4,7 @@
     <a href="https://github.com/MajMcCloud/ServiceManager/releases/latest"><img src="https://img.shields.io/github/v/tag/MajMcCloud/ServiceManager?label=release" alt="release"/></a>
     <a href="https://github.com/MajMcCloud/ServiceManager/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/MajMcCloud/ServiceManager/ci.yml?branch=main" alt="build"/></a>
     <a href="https://github.com/MajMcCloud/ServiceManager/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MajMcCloud/ServiceManager" alt="license"/></a>
-    <a href="https://github.com/MajMcCloud/ServiceManager/releases/latest"><img src="https://img.shields.io/badge/.NET-11-blue" alt="release"/></a>
+    <a href="https://github.com/MajMcCloud/ServiceManager/releases/latest"><img src="https://img.shields.io/badge/.NET-10-blue" alt="release"/></a>
   </p>
 
 A tool for managing mostly console applications like Cronjobs.
@@ -18,14 +18,14 @@ also name the Windows accounts that may connect. See [Network Security](#network
 
 ## Build
 
-Targets .NET 11 (`net11.0-windows`). The SDK restores everything a build needs, no third party UI controls are used, so a plain clone builds out of the box:
+Targets .NET 10 (`net10.0-windows`). The SDK restores everything a build needs, no third party UI controls are used, so a plain clone builds out of the box:
 
 ```
 dotnet restore ServiceManager.sln
 dotnet build ServiceManager.sln -c Release
 ```
 
-Running the program needs the .NET 11 Desktop runtime and the ASP.NET Core runtime. A package with a runtime
+Running the program needs the .NET 10 Desktop runtime and the ASP.NET Core runtime. A package with a runtime
 identifier in its name carries its own runtime and needs no installation, `publish.ps1 -Runtime win-x64,win-arm64`
 builds one per architecture.
 

@@ -6,12 +6,12 @@ Guidance for Copilot when working on this repository. It applies to the whole pr
 
 ServiceManager is a Windows service that watches services and processes and raises events
 (start, stop, crash, high memory, no response). Events can be forwarded to notification
-providers. Built on .NET 11, a WinForms UI, a Windows service hosted by CoreWCF, and extensions
+providers. Built on .NET 10, a WinForms UI, a Windows service hosted by CoreWCF, and extensions
 that are loaded at runtime from the `extensions` folder.
 
 Build with `dotnet build ServiceManager.sln`, the projects are SDK style so the restore comes along
 with it. Tests run through `dotnet test ServiceManager.Tests`, or through VSTest in Visual Studio
-against `ServiceManager.Tests\bin\Debug\net11.0-windows\ServiceManager.Tests.dll`.
+against `ServiceManager.Tests\bin\Debug\net10.0-windows\ServiceManager.Tests.dll`.
 
 ## Language
 

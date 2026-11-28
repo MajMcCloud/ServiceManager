@@ -17,7 +17,7 @@
 	is removed again once the ZIP is written.
 
 	Two kinds of package come out of the script. The framework dependent one is small but needs the
-	.NET 11 Desktop runtime and the ASP.NET Core runtime on the target machine. Every runtime identifier
+	.NET 10 Desktop runtime and the ASP.NET Core runtime on the target machine. Every runtime identifier
 	given with -Runtime adds a self contained package that carries its own runtime, so it runs on a
 	machine without any .NET installation.
 
@@ -485,7 +485,7 @@ $groups = Split-ChangeLog $subjects
 $notes = @(
     "## ServiceManager $Version",
     '',
-    "As of: $date - commit $sha - .NET 11",
+    "As of: $date - commit $sha - .NET 10",
     ''
 )
 
@@ -506,7 +506,7 @@ if ($subjects.Count -eq 0)
 $notes += @(
     '### Deployment',
     '',
-    '1. Pick a package: the one without a runtime identifier needs the .NET 11 Desktop runtime and the ASP.NET Core runtime, the ones with a runtime identifier carry their own runtime and need no installation.',
+    '1. Pick a package: the one without a runtime identifier needs the .NET 10 Desktop runtime and the ASP.NET Core runtime, the ones with a runtime identifier carry their own runtime and need no installation.',
     '2. Unpack the ZIP into a single folder, e.g. C:\Program Files\ServiceManager.',
     '3. Start ServiceManager.UI.exe as an administrator.',
     '4. Install the service: the UI dialog uses <start path>\ServiceManager.exe, both programs have to stay in the same folder.',
